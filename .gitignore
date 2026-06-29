@@ -1,0 +1,94 @@
+# ==========================================
+# 🎮 SFML & C++ Project Executables / Binaries
+# ==========================================
+*.exe
+*.bin
+*.out
+*.app
+*.o
+*.obj
+*.so
+*.dylib
+*.a
+*.lib
+
+# ==========================================
+# 🛠️ Microsoft Visual Studio
+# ==========================================
+# Build outputs
+Debug/
+Release/
+x64/
+x86/
+ARM/
+ARM64/
+[Dd]ebug/
+[Rr]elease/
+
+# User-specific & temporary project settings
+*.vcxproj.user
+*.vcxproj.filters
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Visual Studio cache, tracking, and database files
+.vs/
+*.sdf
+*.opensdf
+*.VC.db
+*.VC.opendb
+*.ipch
+*.aps
+
+# ==========================================
+# 🚀 JetBrains CLion & CMake
+# ==========================================
+.idea/
+cmake-build-debug/
+cmake-build-release/
+CMakeCache.txt
+CMakeFiles/
+Makefile
+cmake_install.cmake
+targets/
+
+# ==========================================
+# 🍏 macOS & Xcode
+# ==========================================
+.DS_Store
+.AppleDouble
+.LSOverride
+DerivedData/
+*.xcodeproj/xcuserdata/
+*.xcodeproj/project.xcworkspace/xcuserdata/
+
+# ==========================================
+# 💻 Operating System & Editor Junk
+# ==========================================
+# Windows thumbnail caches
+Thumbs.db
+ehthumbs.db
+
+# Visual Studio Code settings
+.vscode/
+
+# Text logs and crash dumps
+*.log
+*.tlog
+*.log.*
+*.dmp
+
+# ==========================================
+# ⚡ Ninja Build Files
+# ==========================================
+*.ninja
+.ninja_log
+.ninja_deps
+
+# ==========================================
+# ⚙️ JSON Exclusions (Keep assets, ignore environment settings)
+# ==========================================
+CMakeUserPresets.json
+.vscode/*.json

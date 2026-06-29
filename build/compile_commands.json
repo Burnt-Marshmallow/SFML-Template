@@ -1,0 +1,14 @@
+[
+{
+  "directory": "C:/Users/burni/OneDrive/Desktop/C++/SFMLTemplate/build",
+  "command": "C:\\Strawberry\\c\\bin\\c++.exe -isystem C:/SFML/SFML-3.1.0/include -g -std=gnu++17 -o CMakeFiles\\SFMLTemplate.dir\\src\\main.cpp.obj -c C:\\Users\\burni\\OneDrive\\Desktop\\C++\\SFMLTemplate\\src\\main.cpp",
+  "file": "C:\\Users\\burni\\OneDrive\\Desktop\\C++\\SFMLTemplate\\src\\main.cpp",
+  "output": "CMakeFiles\\SFMLTemplate.dir\\src\\main.cpp.obj"
+},
+{
+  "directory": "C:/Users/burni/OneDrive/Desktop/C++/SFMLTemplate/build",
+  "command": "C:\\Strawberry\\c\\bin\\c++.exe -isystem C:/SFML/SFML-3.1.0/include -g -std=gnu++17 -o CMakeFiles\\SFMLTemplate.dir\\src\\Classes.cpp.obj -c C:\\Users\\burni\\OneDrive\\Desktop\\C++\\SFMLTemplate\\src\\Classes.cpp",
+  "file": "C:\\Users\\burni\\OneDrive\\Desktop\\C++\\SFMLTemplate\\src\\Classes.cpp",
+  "output": "CMakeFiles\\SFMLTemplate.dir\\src\\Classes.cpp.obj"
+}
+]
